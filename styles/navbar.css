@@ -1,0 +1,79 @@
+.navbar {
+  background: rgba(13, 13, 13, 0.85);
+  backdrop-filter: blur(10px);
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 77, 166, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 77, 166, 0.3);
+}
+
+.navbar-tabs {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.navbar-tab {
+  color: #a0a0a0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0;
+  position: relative;
+}
+
+.navbar-tab:hover {
+  color: #ff4da6;
+  transform: scale(1.1);
+}
+
+.navbar-tab.active {
+  color: #ff4da6;
+  text-shadow: 0 0 8px rgba(255, 77, 166, 0.5);
+}
+
+.navbar-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #ff4da6;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #ff4da6;
+  animation: fadeIn 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .navbar-tabs {
+    gap: 1.5rem;
+  }
+  .navbar-logo {
+    font-size: 1.3rem;
+  }
+}

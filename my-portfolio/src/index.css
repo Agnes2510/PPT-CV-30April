@@ -1,0 +1,6 @@
+/* Reset and base styles already in App.css */
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
